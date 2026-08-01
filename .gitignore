@@ -1,0 +1,42 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+build
+.next
+out
+
+# Turbo cache
+.turbo
+
+# Vite
+.vite
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+
+# Coverage
+coverage
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Generated files
+*.tsbuildinfo
